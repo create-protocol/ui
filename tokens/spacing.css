@@ -1,0 +1,32 @@
+/*
+ * @create-protocol/ui — spacing and radius tokens
+ *
+ * Spacing scale is a 4px base, matching Tailwind's default. Kept explicit
+ * so consumers not using Tailwind still get consistent spacing.
+ */
+
+:root {
+  --cp-space-0:  0;
+  --cp-space-1:  0.25rem;  /* 4px  */
+  --cp-space-2:  0.5rem;   /* 8px  */
+  --cp-space-3:  0.75rem;  /* 12px */
+  --cp-space-4:  1rem;     /* 16px */
+  --cp-space-5:  1.25rem;  /* 20px */
+  --cp-space-6:  1.5rem;   /* 24px */
+  --cp-space-8:  2rem;     /* 32px */
+  --cp-space-10: 2.5rem;   /* 40px */
+  --cp-space-12: 3rem;     /* 48px */
+  --cp-space-16: 4rem;     /* 64px */
+
+  /* border radii */
+  --cp-radius-sm:   0.25rem;
+  --cp-radius-md:   0.5rem;
+  --cp-radius-lg:   0.75rem;
+  --cp-radius-xl:   1rem;
+  --cp-radius-full: 9999px;
+
+  /* elevation / shadow */
+  --cp-shadow-sm: 0 1px 2px rgba(10, 10, 15, 0.06);
+  --cp-shadow-md: 0 4px 12px rgba(10, 10, 15, 0.08);
+  --cp-shadow-lg: 0 12px 32px rgba(10, 10, 15, 0.12);
+}

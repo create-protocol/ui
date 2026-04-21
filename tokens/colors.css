@@ -1,0 +1,65 @@
+/*
+ * @create-protocol/ui — color tokens
+ *
+ * Tokens are exposed as CSS custom properties so they can be overridden
+ * per-theme via a `data-theme` attribute on :root. No JS needed.
+ *
+ * Naming: --cp-color-<role>[-<variant>]
+ *   role:     surface | surface-muted | text | text-muted | border |
+ *             accent | success | warn | danger
+ *   variant:  (optional) hover | active | subtle
+ */
+
+:root,
+:root[data-theme="light"] {
+  /* surfaces */
+  --cp-color-surface:        #ffffff;
+  --cp-color-surface-muted:  #f5f5f7;
+  --cp-color-surface-sunken: #eeeef2;
+
+  /* text */
+  --cp-color-text:           #0a0a0f;
+  --cp-color-text-muted:     #55555f;
+  --cp-color-text-inverse:   #ffffff;
+
+  /* border */
+  --cp-color-border:         #e4e4ea;
+  --cp-color-border-strong:  #c8c8d0;
+
+  /* brand accent — Create Protocol purple */
+  --cp-color-accent:         #7057ff;
+  --cp-color-accent-hover:   #5b44e6;
+  --cp-color-accent-subtle:  #eeeaff;
+
+  /* semantic */
+  --cp-color-success:        #0a8a5b;
+  --cp-color-success-subtle: #e3f6ee;
+  --cp-color-warn:           #b86e00;
+  --cp-color-warn-subtle:    #fdf2db;
+  --cp-color-danger:         #c62828;
+  --cp-color-danger-subtle:  #fde8e8;
+}
+
+:root[data-theme="dark"] {
+  --cp-color-surface:        #0b0b10;
+  --cp-color-surface-muted:  #14141c;
+  --cp-color-surface-sunken: #090910;
+
+  --cp-color-text:           #f3f3f7;
+  --cp-color-text-muted:     #9898a3;
+  --cp-color-text-inverse:   #0a0a0f;
+
+  --cp-color-border:         #24242e;
+  --cp-color-border-strong:  #36364a;
+
+  --cp-color-accent:         #8a74ff;
+  --cp-color-accent-hover:   #a391ff;
+  --cp-color-accent-subtle:  #1d1835;
+
+  --cp-color-success:        #3fd39a;
+  --cp-color-success-subtle: #0f2a22;
+  --cp-color-warn:           #f0a955;
+  --cp-color-warn-subtle:    #2b1e0c;
+  --cp-color-danger:         #ff6b6b;
+  --cp-color-danger-subtle:  #2a1111;
+}
